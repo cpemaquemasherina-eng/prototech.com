@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototech: Prototyping & Development</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+        /* Custom scroll-to animation for smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-header {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+        .section-subheader {
+            font-size: 1.125rem;
+            color: #4b5563;
+            margin-bottom: 2rem;
+        }
+        /* Hide scrollbar for a cleaner look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-900">Prototech</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#services" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Services</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Portfolio</a>
+                <a href="#about" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">About</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-gray-900 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <a href="#services" class="block py-3 px-4 text-gray-600 hover:bg-gray-100 transition-colors duration-300">Services</a>
+            <a href="#portfolio" class="block py-3 px-4 text-gray-600 hover:bg-gray-100 transition-colors duration-300">Portfolio</a>
+            <a href="#about" class="block py-3 px-4 text-gray-600 hover:bg-gray-100 transition-colors duration-300">About</a>
+            <a href="#contact" class="block py-3 px-4 text-gray-600 hover:bg-gray-100 transition-colors duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="bg-gradient-to-r from-gray-700 to-gray-900 text-white py-24 text-center">
+            <div class="container mx-auto px-4">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-4 leading-tight">Your Vision, Our Innovation.</h1>
+                <p class="text-lg md:text-xl mb-8 opacity-90">We turn innovative concepts into functional, market-ready prototypes and robust digital products.</p>
+                <a href="#contact" class="bg-white text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-transform duration-300">
+                    Start Your Project
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="section-header">Our Services</h2>
+                <p class="section-subheader max-w-2xl mx-auto">From concept to completion, we provide a full spectrum of development services to bring your vision to life.</p>
+                <!-- Horizontal scrolling row for services -->
+                <div class="flex space-x-8 overflow-x-auto no-scrollbar py-4">
+                    <!-- Service Card 1 -->
+                    <div class="flex-shrink-0 w-80 bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-gray-200 rounded-full p-4">
+                                <svg class="w-10 h-10 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9.25 10.75M16.25 17L15.75 10.75M15.75 10.75V7.75M15.75 10.75V7.75M15.75 7.75L12 4M12 4L8.25 7.75M12 4L12 19"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 14.75L12 19L20 14.75"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V4"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Custome Software Development</h3>
+                        <p class="text-gray-600">Quickly build and test your ideas with interactive, high-fidelity prototypes. Validate your concepts before you code.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="flex-shrink-0 w-80 bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-gray-200 rounded-full p-4">
+                                <svg class="w-10 h-10 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">System Integration and Optimization </h3>
+                        <p class="text-gray-600">From front-end UI to back-end logic and databases, we build scalable and secure full-stack applications.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="flex-shrink-0 w-80 bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-gray-200 rounded-full p-4">
+                                <svg class="w-10 h-10 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-2m-4 2a6 6 0 100-12m4 10a6 6 0 110-12"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11h.01M17 11h.01M10 6h.01M15 6h.01"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Rapid Prototyping </h3>
+                        <p class="text-gray-600">Crafting intuitive and engaging user experiences. We focus on clean, modern design that delights your users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 bg-gray-200">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="section-header">Our Work</h2>
+                <p class="section-subheader max-w-2xl mx-auto">A glimpse into some of the projects we've helped bring to life for our clients.</p>
+                <!-- Horizontal scrolling row for portfolio items -->
+                <div class="flex space-x-8 overflow-x-auto no-scrollbar py-4">
+                    <!-- Portfolio Item 1 -->
+                    <div class="flex-shrink-0 w-96 bg-white rounded-xl shadow-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/000000/ffffff?text=Mobile+App" alt="Project Alpha" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Project Alpha</h3>
+                            <p class="text-gray-600 text-sm">A mobile app for a finance startup, focusing on a seamless user experience and secure data management.</p>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 2 -->
+                    <div class="flex-shrink-0 w-96 bg-white rounded-xl shadow-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/000000/ffffff?text=SaaS+Platform" alt="Project Beta" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Project Beta</h3>
+                            <p class="text-gray-600 text-sm">A web-based SaaS platform for project management, featuring a custom, interactive dashboard.</p>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 3 -->
+                    <div class="flex-shrink-0 w-96 bg-white rounded-xl shadow-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/000000/ffffff?text=E-commerce+Prototype" alt="Project Gamma" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Project Gamma</h3>
+                            <p class="text-gray-600 text-sm">An e-commerce prototype with dynamic product catalogs and a streamlined checkout flow.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-4 text-center">
+                <!-- Prototech logo added here -->
+                <img src="C:\Users\Sherina\Downloads\ProtoTechLogo.png" alt="Prototech Logo" class="mx-auto mb-4 rounded-xl">
+                <h2 class="section-header">About Prototech</h2>
+                <p class="section-subheader max-w-2xl mx-auto">ProtoTech was founded on the principle that the best innovations come from rapid iteration and a deep understanding of the user, working closely with clients to transform ambitious ideas into tangible, testable products.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-6 md:space-y-0 md:space-x-12">
+                    <div class="md:w-1/2 text-left">
+                        <p class="text-lg text-gray-700 mb-4">
+                            With a collaborative, agile, and transparent approach, we build strong partnerships that empower clients to be part of every step of the journey, making ProtoTech Cagayan Valley’s pioneering prototyping and programming development company.
+                        </p>
+                        <p class="text-lg text-gray-700">
+                            Our process is collaborative, agile, and transparent. We believe in building strong partnerships and empowering our clients to be an integral part of the development journey.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2">
+                        <img src="C:\Users\Sherina\Downloads\Banner.png" alt="Prototech Team" class="w-full h-auto rounded-xl shadow-xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-200">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="section-header">Get in Touch</h2>
+                <p class="section-subheader max-w-2xl mx-auto">Ready to build your next big idea? Contact us today to discuss your project.</p>
+                <div class="mt-8 mb-8 text-gray-700 space-y-2">
+                    <p class="flex items-center justify-center space-x-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2 2A20 20 0 0 1 2 4a2 2 0 0 1 2-2h3l2 4c.14.3.4.52.7.6l2.5 1.5a1.5 1.5 0 0 1 1.7 0l2.5-1.5c.3-.08.56-.3.7-.6l2-4h3a2 2 0 0 1 2 2z"></path></svg>
+                        <span>+639564109079</span>
+                    </p>
+                    <p class="flex items-center justify-center space-x-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="3"></circle></svg>
+                        <span>Caritan Norte, Tuguegarao City, Cagayan, Tuguegarao City, Philippines, 3500</span>
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg max-w-lg mx-auto">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-left text-sm font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2 focus:ring-gray-500 focus:border-gray-500" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-left text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2 focus:ring-gray-500 focus:border-gray-500" placeholder="you@example.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-left text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2 focus:ring-gray-500 focus:border-gray-500" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <div id="form-message" class="text-sm font-medium text-gray-600 hidden"></div>
+                        <button type="submit" class="w-full py-3 px-4 bg-gray-900 text-white font-bold rounded-full shadow-lg hover:bg-gray-700 transition-colors duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Prototech. All rights reserved.</p>
+            <div class="mt-4 text-sm text-gray-400">
+                <p>Phone: +639564109079</p>
+                <p>Location: Caritan Norte, Tuguegarao City, Cagayan, Tuguegarao City, Philippines, 3500</p>
+            </div>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="mailto:pro2techofficial@gmail.com" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="Gmail">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <path d="M22 6L12 13L2 6"></path>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/Prototech" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.959.184-1.334 1.115-1.334h2.885v-5h-4.885c-4.155 0-5.115 2.112-5.115 4.978v2.022z"></path>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/pro2techofficial" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.013 4.85.074 3.203.153 4.418 1.418 4.57 4.57.06.06.074.45.074.85h.001v4.85c0 3.204-.013 3.584-.074 4.85-.153 3.203-1.418 4.418-4.57 4.57-.06.06-.45.074-.85.074h-4.85c-3.204 0-3.584-.013-4.85-.074-3.203-.153-4.418-1.418-4.57-4.57-.06-.06-.074-.45-.074-.85v-4.85c0-3.204.013-3.584.074-4.85.153-3.203 1.418-4.418 4.57-4.57.06-.06.45-.074.85-.074h4.85zM12 4.664c-4.045 0-4.524.017-5.807.08-.94.045-1.492.368-1.897.773-.405.405-.728.957-.773 1.897-.063 1.283-.08 1.762-.08 5.807s.017 4.524.08 5.807c.045.94.368 1.492.773 1.897.405.405.957.728 1.897.773 1.283.063 1.762.08 5.807.08s4.524-.017 5.807-.08c.94-.045 1.492-.368 1.897-.773.405-.405.728-.957.773-1.897.063-1.283.08-1.762.08-5.807s-.017-4.524-.08-5.807c-.045-.94-.368-1.492-.773-1.897-.405-.405-.957-.728-1.897-.773-1.283-.063-1.762-.08-5.807-.08zm0 2.454c-2.695 0-4.883 2.188-4.883 4.883s2.188 4.883 4.883 4.883 4.883-2.188 4.883-4.883-2.188-4.883-4.883-4.883zM12 14.65c-1.464 0-2.65-1.186-2.65-2.65s1.186-2.65 2.65-2.65 2.65 1.186 2.65 2.65-1.186 2.65-2.65 2.65zm5.725-7.794c0 .64-.52.923-.923.923s-.923-.283-.923-.923c0-.64.406-.923.923-.923s.923.283.923.923z"></path>
+                    </svg>
+                </a>
+                <a href="https://www.tiktok.com/@pro2techofficial" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.525 10.375c.105-.333.364-.67.755-.838.391-.168.976-.168 1.545 0 .569.168 1.154.505 1.724.838.569.333.933.568.99.789.057.221.057.442.023.67-.034.228-.08.41-.144.595-.064.185-.145.385-.245.548-.1.163-.205.31-.325.46-.12.15-.24.288-.36.417-.12.129-.228.232-.335.31-.107.078-.21.134-.31.18-.1.045-.19.068-.27.068-.08 0-.17-.023-.25-.068-.08-.045-.16-.102-.25-.18-.09-.078-.18-.175-.27-.29-.095-.115-.175-.26-.25-.405-.075-.145-.14-.298-.195-.455-.055-.157-.09-.32-.1-.49-.01-.17-.01-.36.005-.53.015-.17-.035-.38-.085-.625-.05-.245-.125-.515-.225-.795-.1-.28-.21-.56-.34-.84-.13-.28-.26-.54-.4-.78-.14-.24-.268-.445-.385-.605-.117-.16-.225-.268-.325-.33-.1-.06-.185-.09-.25-.09-.065 0-.14.015-.225.045-.085.03-.17.06-.25.12-.08.06-.16.125-.22.2-.06.075-.12.16-.17.26-.05.1-.09.21-.125.325-.035.115-.055.24-.065.37-.01.13-.01.27.005.41.015.14-.035.29-.085.455-.05.165-.125.35-.225.53-.1.18-.21.36-.34.54-.13.18-.26.34-.4.49-.14.15-.268.275-.385.39-.117.115-.225.205-.325.27-.1.065-.185.095-.25.095-.065 0-.14-.015-.225-.045-.085-.03-.17-.06-.25-.12-.08-.06-.16-.125-.22-.2-.06-.075-.12-.16-.17-.26-.05-.1-.09-.21-.125-.325-.035-.115-.055-.24-.065-.37-.01-.13-.01-.27.005-.41.015-.14-.035.29-.085.455-.05.165-.125.35-.225.53-.1.18-.21.36-.34.54-.13.18-.26.34-.4-.49z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Simple form submission handler
+        const contactForm = document.getElementById('contact-form');
+        const formMessage = document.getElementById('form-message');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // In a real application, you would send this data to a backend server.
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData.entries());
+
+            console.log('Form data submitted:', data);
+
+            formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+            formMessage.classList.remove('hidden');
+            contactForm.reset();
+        });
+    </script>
+
+</body>
+</html>
